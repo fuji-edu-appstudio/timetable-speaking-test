@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5年松組 Timetable Speaking Test</title>
+  <meta name="description" content="小学校5年生向けの英語時間割スピーキング・パフォーマンステスト用ウェブアプリ">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+  <a class="skip-link" href="#app">本文へ移動</a>
+  <header class="topbar" aria-label="アプリ上部">
+    <div class="brand-mark" aria-hidden="true">5</div>
+    <div>
+      <p class="eyebrow">5年松組</p>
+      <p class="topbar-title">Timetable Speaking Test</p>
+    </div>
+    <div class="state-pill" id="statePill" aria-live="polite">準備OK</div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div id="liveRegion" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <template id="blankPeriodTemplate">
+    <div class="period-card blank-card">
+      <span class="period-number"></span>
+      <span class="blank-line" aria-hidden="true"></span>
+    </div>
+  </template>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
